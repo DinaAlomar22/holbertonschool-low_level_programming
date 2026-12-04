@@ -6,3 +6,4 @@ This project covers singly linked lists in C: building nodes, traversing and pri
 
 - `lists.h` - header file with the `list_t` structure and prototypes
 - `0-print_list.c` - prints all elements of a `list_t` list
+- `1-list_len.c` - returns the number of elements in a `list_t` list
